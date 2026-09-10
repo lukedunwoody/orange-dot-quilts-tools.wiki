@@ -4,7 +4,7 @@ This wiki contains usage guides and troubleshooting resources for our tools.
 
 ## Getting Started
 
-- **Accessing tools:** You can access our tool suite at [tools.orangedotquilts.com](https://orange-dot-quilts-tools.pages.dev/).
+- **Accessing tools:** You can access our tool suite at [tools.orangedotquilts.com](https://tools.orangedotquilts.com/).
 - **Documentation:** Explore the sidebar menu to find step-by-step setup guides and detailed instructions for individual tools.
 
 ## Feedback & Support
